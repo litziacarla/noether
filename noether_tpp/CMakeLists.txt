@@ -112,6 +112,7 @@ add_library(
   src/tool_path_planners/raster/plane_slicer_raster_planner.cpp
   src/tool_path_planners/raster/grid_slicer_raster_planner.cpp
   src/tool_path_planners/raster/cross_slicer_raster_planner.cpp
+  src/tool_path_planners/raster/spiral_slicer_raster_planner.cpp
   src/tool_path_planners/raster/plane_slicer_legacy_raster_planner.cpp
 )
 

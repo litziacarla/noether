@@ -78,6 +78,7 @@ add_library(
   src/tool_path_modifiers/compound_modifier.cpp
   src/tool_path_modifiers/concatenate_modifier.cpp
   src/tool_path_modifiers/crop_lines_modifier.cpp
+  src/tool_path_modifiers/crop_points_modifier.cpp
   src/tool_path_modifiers/direction_of_travel_orientation_modifier.cpp
   src/tool_path_modifiers/fixed_orientation_modifier.cpp
   src/tool_path_modifiers/moving_average_orientation_smoothing_modifier.cpp

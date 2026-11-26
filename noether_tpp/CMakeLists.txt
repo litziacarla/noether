@@ -81,6 +81,7 @@ add_library(
   src/tool_path_modifiers/crop_points_modifier.cpp
   src/tool_path_modifiers/direction_of_travel_orientation_modifier.cpp
   src/tool_path_modifiers/fixed_orientation_modifier.cpp
+  src/tool_path_modifiers/grid_raster_organization_modifier.cpp
   src/tool_path_modifiers/moving_average_orientation_smoothing_modifier.cpp
   src/tool_path_modifiers/raster_organization_modifier.cpp
   src/tool_path_modifiers/snake_organization_modifier.cpp
@@ -108,6 +109,7 @@ add_library(
   src/tool_path_planners/raster/direction_generators/principal_axis_direction_generator.cpp
   src/tool_path_planners/raster/direction_generators/pca_rotated_direction_generator.cpp
   src/tool_path_planners/raster/plane_slicer_raster_planner.cpp
+  src/tool_path_planners/raster/grid_slicer_raster_planner.cpp
   src/tool_path_planners/raster/plane_slicer_legacy_raster_planner.cpp
 )
 
